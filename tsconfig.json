@@ -1,13 +1,12 @@
 {
   "compilerOptions": {
     "target": "es6",
-    "module": "esnext",
-    "jsx": "react-jsx",
-    "checkJs": false,
+    "module": "commonjs",
+    "checkJs": true,
     "allowJs": true,
-    "strict": false,
     "noEmit": true,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "strict": false
   },
   "include": ["src/**/*", "*.js"],
   "exclude": ["node_modules"]
